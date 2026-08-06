@@ -63,10 +63,11 @@ No database setup is required.
 
 ## 🎬 Project Walkthrough
 
-One video covering the full game — menu, levels, workshop, gameplay, and game over:
+Click the preview image below to watch the full system walkthrough on Google Drive:
 
-<!-- Paste your walkthrough video link here -->
-
+<a href="https://drive.google.com/file/d/1QLBE-6kbadqOvqRR_URS6JgPsQVyRf52/view?usp=drive_link" target="_blank">
+  <img src="https://github.com/user-attachments/assets/2a0dbc8a-1425-4ed7-898a-afccf083eaf9" alt="Main menu" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
+</a>
 ---
 
 ## 📁 Project Structure
@@ -93,27 +94,27 @@ snake/
   <tr>
     <td>
       <!-- Main menu -->
-      <img src="" width="400" style="border-radius: 8px; border: 1px solid #e1e4e8; margin: 4px;" alt="Main menu" />
+      <img src="https://github.com/user-attachments/assets/2a0dbc8a-1425-4ed7-898a-afccf083eaf9" alt="Main menu" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
     <td>
       <!-- Level select -->
-      <img src="" width="400" style="border-radius: 8px; border: 1px solid #e1e4e8; margin: 4px;" alt="Level select" />
+      <img src="https://github.com/user-attachments/assets/0a49505e-35d9-40c3-8c5f-fd6652871c16" alt="Level select" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
   </tr>
   <tr>
     <td>
       <!-- In-game HUD -->
-      <img src="" width="400" style="border-radius: 8px; border: 1px solid #e1e4e8; margin: 4px;" alt="Gameplay" />
+      <img src="https://github.com/user-attachments/assets/debf36d8-8843-458b-ada0-117dac55f949" alt="In-game HUD" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
     <td>
       <!-- Snake workshop -->
-      <img src="" width="400" style="border-radius: 8px; border: 1px solid #e1e4e8; margin: 4px;" alt="Snake workshop" />
+      <img src="https://github.com/user-attachments/assets/cc2f347d-5d07-4845-ac9a-0fc8e146df92" alt="Snake workshop" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
   </tr>
   <tr>
     <td>
       <!-- Game over -->
-      <img src="" width="400" style="border-radius: 8px; border: 1px solid #e1e4e8; margin: 4px;" alt="Game over" />
+      <img src="https://github.com/user-attachments/assets/91321834-0c28-46cd-87f3-0d214cccaa87" alt="Game over" width="100%" style="border-radius: 8px; border: 1px solid #e1e4e8;" />
     </td>
     <td></td>
   </tr>
